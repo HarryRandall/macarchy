@@ -1,3 +1,6 @@
+I switched to [Omarchy on Mac](https://omarchy.org/manual/mac-support/).  
+I'm on an M4.
+
 <p align="center">
   <img src="resources/app/logo.svg" width="112" alt="Macarchy logo">
 </p>
